@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Nothing to declare here: the home-screen activity is the phone app's (Noctorium-Mobile's LauncherActivity), switched
+  off until Player mode is turned on in its Settings, so no phone is ever asked to choose Noctorium as its home screen
+  unless its owner asked for that.
+-->
+<manifest />
